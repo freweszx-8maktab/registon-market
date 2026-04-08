@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <title>Document</title>
+</head>
+<body>
+    <header class="main-header">
+    <div class="header-container">
+        <!-- Логотип -->
+        <div class="logo" onclick="location.href='index.html'">
+            REGISTON <span>MARKET</span>
+        </div>
+
+        <!-- Переключатель (Фишка Les Ailes) -->
+        <div class="delivery-type">
+            <button class="type-btn active" onclick="selectType(this)">Доставка</button>
+            <button class="type-btn" onclick="selectType(this)">Самовывоз</button>
+        </div>
+
+        <!-- Правая часть -->
+        <div class="header-actions">
+            <nav class="nav-links">
+                <a href="./sale.html">Акции</a>
+                <a href="#about-us">О нас</a>
+                <a href="fili.html">О нас</a>
+            </nav>
+            <div class="header-cart" onclick="toggleCart()">
+                <span class="cart-icon"> <a href="./index.html">Registon Market</a></span>
+                <span class="cart-badge">0</span>
+            </div>
+        </div>
+    </div>
+</header>
+
+    <section id="about-us" class="premium-about">
+    <!-- Блок 1: Главная идея -->
+    <div class="about-hero">
+        <div class="about-text">
+            
+            <h2>Больше, чем просто маркет. <br><span>С заботой о Чирчике.</span></h2>
+            <p>Registon Market — это место, где свежесть продуктов встречается с современным сервисом. Мы отбираем лучшее, чтобы вы могли радовать своих близких каждый день.</p>
+        </div>
+        <div class="about-image-main">
+            <img src="https://freepik.com" alt="Registon Interior">
+        </div>
+    </div>
+
+    <!-- Блок 2: Цифры (Премиум карточки) -->
+    <div class="stats-grid">
+        <div class="stat-card">
+            <h3>10+</h3>
+            <p>лет опыта на рынке</p>
+        </div>
+        <div class="stat-card">
+            <h3>5000+</h3>
+            <p>товаров в наличии</p>
+        </div>
+        <div class="stat-card">
+            <h3>30 мин</h3>
+            <p>среднее время доставки</p>
+        </div>
+        <div class="stat-card">
+            <h3>15к+</h3>
+            <p>довольных клиентов</p>
+        </div>
+    </div>
+
+    <!-- Блок 3: Ценности -->
+    <div class="values-section">
+        <div class="value-item">
+            <div class="value-icon">🌿</div>
+            <h4>Всегда свежее</h4>
+            <p>Ежедневные поставки овощей, фруктов и парного мяса напрямую от фермеров.</p>
+        </div>
+        <div class="value-item">
+            <div class="value-icon">⚡</div>
+            <h4>Скорость</h4>
+            <p>Наша курьерская служба знает каждый уголок Чирчика, чтобы доставить заказ вовремя.</p>
+        </div>
+        <div class="value-item">
+            <div class="value-icon">💎</div>
+            <h4>Сервис</h4>
+            <p>Мы ценим ваше время и комфорт, предлагая только лучшее обслуживание.</p>
+        </div>
+    </div>
+</section>
+<footer class="premium-footer">
+    <div class="footer-container">
+        <!-- Блок 1: О бренде -->
+        <div class="footer-info">
+            <div class="footer-logo">REGISTON <span>MARKET</span></div>
+            <p>Ваш надежный гид в мире свежих продуктов в Чирчике. Качество, проверенное временем.</p>
+            <div class="social-links">
+                <a href="#">📱 Instagram</a>
+                <a href="#">✈️ Telegram</a>
+                <a href="#">📘 Facebook</a>
+            </div>
+        </div>
+
+        <!-- Блок 2: Навигация -->
+        <div class="footer-links">
+            <h4>Меню</h4>
+            <ul>
+                <li><a href="#">Каталог</a></li>
+                <li><a href="#">Акции</a></li>
+                <li><a href="#">Доставка</a></li>
+                <li><a href="#">О нас</a></li>
+            </ul>
+        </div>
+
+        <!-- Блок 3: Контакты -->
+        <div class="footer-contacts">
+            <h4>Контакты</h4>
+            <p>📍 г. Чирчик, ул. Ш. Рашидова, 12</p>
+            <p>📞 +998 70 123 45 67</p>
+            <p>⏰ 08:00 - 23:00 (Без выходных)</p>
+        </div>
+    </div>
+    
+    <div class="footer-bottom">
+        <p>© 2026 Registon Market. Все права защищены. Сделано с ❤️ в Чирчике.</p>
+    </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Registon Market | Order Food</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   <header class="les-ailes-header">
+    <div class="header-container">
+        <!-- Логотип -->
+        <div class="logo">
+            REGISTON <span>MARKET</span>
+        </div>
+
+        <!-- Переключатель Доставка/Самовывоз -->
+        <div class="delivery-toggle">
+            <button class="toggle-btn active">Доставка</button>
+            <button class="toggle-btn">Самовывоз</button>
+        </div>
+
+        <!-- Правая часть: Меню и Корзина -->
+        <div class="header-right">
+            <nav class="desktop-nav">
+                <a href="./info.html">О нас</a>
+                <a href="./sale.html">Акции</a>
+                <a href="fili.html">Филиалы</a>
+            </nav>
+            <div class="cart-icon-wrapper">
+                <div class="cart-icon">🛒</div>
+                <span class="cart-badge">3</span>
+            </div>
+            <div class="user-icon">👤</div>
+        </div>
+</header>
+<!-- Категории (скролл) -->
+
+
+<section class="hero">
+    <div class="hero-text">
+        <h1>Fresh groceries delivered to your door</h1>
+        <p>Fast delivery and best prices every day</p>
+        <button>Shop Now</button>
+    </div>
+    <div class="hero-image">
+        <img src="images/basket.png" alt="">
+    </div>
+</section>
+
+<section class="categories">
+    <div class="card">🥬 Vegetables</div>
+    <div class="card">🍎 Fruits</div>
+    <div class="card">🥛 Dairy</div>
+    <div class="card">🍞 Bakery</div>
+</section>
+<section class="shop-tools">
+    <input type="text" id="searchInput" placeholder="Search products..." onkeyup="searchProducts()">
+
+    <select id="categoryFilter" onchange="filterProducts()">
+        <option value="all">All Categories</option>
+        <option value="fruit">Fruits</option>
+        <option value="dairy">Dairy</option>
+        <option value="bakery">Bakery</option>
+    </select>
+</section>
+<section class="market-section">
+    <div class="section-header">
+        <h2>Популярное в Registon</h2>
+        <a href="#" class="view-all">Все ></a>
+    </div>
+    <nav class="category-nav">
+    <div class="cat-item active">Сети</div>
+    <div class="cat-item">Выпечка</div>
+    <div class="cat-item">Мясо</div>
+    <div class="cat-item">Напитки</div>
+    <div class="cat-item">Молочка</div>
+</nav>
+
+<!-- Сетка товаров -->
+<div class="product-grid">
+    <!-- Карточка товара -->
+    <div class="product-card" id="card-1">
+        <img src="https://placeholder.com" alt="Product">
+        <div class="product-info">
+            <h3 class="product-title">4 Friends Лестер чиз</h3>
+            <p class="product-price">141 000 сум</p>
+        </div>
+        
+        <!-- Кнопка управления -->
+        <div class="card-action" id="action-1">
+            <button class="add-initial" onclick="toggleQty(1)">+</button>
+            <div class="qty-selector" style="display: none;">
+                <button onclick="changeQty(1, -1)">-</button>
+                <span class="qty-num">1</span>
+                <button onclick="changeQty(1, 1)">+</button>
+            </div>
+        </div>
+    </div>
+    <div class="product-card" id="card-1">
+        <img src="https://placeholder.com" alt="Product">
+        <div class="product-info">
+            <h3 class="product-title">4 Friends Лестер чиз</h3>
+            <p class="product-price">141 000 сум</p>
+        </div>
+        
+        <!-- Кнопка управления -->
+        <div class="card-action" id="action-1">
+            <button class="add-initial" onclick="toggleQty(1)">+</button>
+            <div class="qty-selector" style="display: none;">
+                <button onclick="changeQty(1, -1)">-</button>
+                <span class="qty-num">1</span>
+                <button onclick="changeQty(1, 1)">+</button>
+            </div>
+        </div>
+    </div>
+    <div class="product-card" id="card-1">
+        <img src="https://placeholder.com" alt="Product">
+        <div class="product-info">
+            <h3 class="product-title">4 Friends Лестер чиз</h3>
+            <p class="product-price">141 000 сум</p>
+        </div>
+        
+        <!-- Кнопка управления -->
+        <div class="card-action" id="action-1">
+            <button class="add-initial" onclick="toggleQty(1)">+</button>
+            <div class="qty-selector" style="display: none;">
+                <button onclick="changeQty(1, -1)">-</button>
+                <span class="qty-num">1</span>
+                <button onclick="changeQty(1, 1)">+</button>
+            </div>
+        </div>
+    </div>
+    <div class="product-card" id="card-1">
+        <img src="https://placeholder.com" alt="Product">
+        <div class="product-info">
+            <h3 class="product-title">4 Friends Лестер чиз</h3>
+            <p class="product-price">141 000 сум</p>
+        </div>
+        
+        <!-- Кнопка управления -->
+        <div class="card-action" id="action-1">
+            <button class="add-initial" onclick="toggleQty(1)">+</button>
+            <div class="qty-selector" style="display: none;">
+                <button onclick="changeQty(1, -1)">-</button>
+                <span class="qty-num">1</span>
+                <button onclick="changeQty(1, 1)">+</button>
+            </div>
+        </div>
+    </div>
+    <div class="product-card" id="card-1">
+        <img src="https://placeholder.com" alt="Product">
+        <div class="product-info">
+            <h3 class="product-title">4 Friends Лестер чиз</h3>
+            <p class="product-price">141 000 сум</p>
+        </div>
+        
+        <!-- Кнопка управления -->
+        <div class="card-action" id="action-1">
+            <button class="add-initial" onclick="toggleQty(1)">+</button>
+            <div class="qty-selector" style="display: none;">
+                <button onclick="changeQty(1, -1)">-</button>
+                <span class="qty-num">1</span>
+                <button onclick="changeQty(1, 1)">+</button>
+            </div>
+        </div>
+    </div>
+    <div class="product-card" id="card-1">
+        <img src="https://placeholder.com" alt="Product">
+        <div class="product-info">
+            <h3 class="product-title">4 Friends Лестер чиз</h3>
+            <p class="product-price">141 000 сум</p>
+        </div>
+        
+        <!-- Кнопка управления -->
+        <div class="card-action" id="action-1">
+            <button class="add-initial" onclick="toggleQty(1)">+</button>
+            <div class="qty-selector" style="display: none;">
+                <button onclick="changeQty(1, -1)">-</button>
+                <span class="qty-num">1</span>
+                <button onclick="changeQty(1, 1)">+</button>
+            </div>
+        </div>
+    </div>
+    <div class="product-card" id="card-1">
+        <img src="https://placeholder.com" alt="Product">
+        <div class="product-info">
+            <h3 class="product-title">4 Friends Лестер чиз</h3>
+            <p class="product-price">141 000 сум</p>
+        </div>
+        
+        <!-- Кнопка управления -->
+        <div class="card-action" id="action-1">
+            <button class="add-initial" onclick="toggleQty(1)">+</button>
+            <div class="qty-selector" style="display: none;">
+                <button onclick="changeQty(1, -1)">-</button>
+                <span class="qty-num">1</span>
+                <button onclick="changeQty(1, 1)">+</button>
+            </div>
+        </div>
+    </div>
+    <div class="product-card" id="card-1">
+        <img src="https://placeholder.com" alt="Product">
+        <div class="product-info">
+            <h3 class="product-title">4 Friends Лестер чиз</h3>
+            <p class="product-price">141 000 сум</p>
+        </div>
+        
+        <!-- Кнопка управления -->
+        <div class="card-action" id="action-1">
+            <button class="add-initial" onclick="toggleQty(1)">+</button>
+            <div class="qty-selector" style="display: none;">
+                <button onclick="changeQty(1, -1)">-</button>
+                <span class="qty-num">1</span>
+                <button onclick="changeQty(1, 1)">+</button>
+            </div>
+        </div>
+    </div>
+    <div class="product-card" id="card-1">
+        <img src="https://placeholder.com" alt="Product">
+        <div class="product-info">
+            <h3 class="product-title">4 Friends Лестер чиз</h3>
+            <p class="product-price">141 000 сум</p>
+        </div>
+        
+        <!-- Кнопка управления -->
+        <div class="card-action" id="action-1">
+            <button class="add-initial" onclick="toggleQty(1)">+</button>
+            <div class="qty-selector" style="display: none;">
+                <button onclick="changeQty(1, -1)">-</button>
+                <span class="qty-num">1</span>
+                <button onclick="changeQty(1, 1)">+</button>
+            </div>
+        </div>
+    </div>
+    <div class="product-card" id="card-1">
+        <img src="https://placeholder.com" alt="Product">
+        <div class="product-info">
+            <h3 class="product-title">4 Friends Лестер чиз</h3>
+            <p class="product-price">141 000 сум</p>
+        </div>
+        
+        <!-- Кнопка управления -->
+        <div class="card-action" id="action-1">
+            <button class="add-initial" onclick="toggleQty(1)">+</button>
+            <div class="qty-selector" style="display: none;">
+                <button onclick="changeQty(1, -1)">-</button>
+                <span class="qty-num">1</span>
+                <button onclick="changeQty(1, 1)">+</button>
+            </div>
+        </div>
+    </div>
+    <div class="product-card" id="card-1">
+        <img src="https://placeholder.com" alt="Product">
+        <div class="product-info">
+            <h3 class="product-title">4 Friends Лестер чиз</h3>
+            <p class="product-price">141 000 сум</p>
+        </div>
+        
+        <!-- Кнопка управления -->
+        <div class="card-action" id="action-1">
+            <button class="add-initial" onclick="toggleQty(1)">+</button>
+            <div class="qty-selector" style="display: none;">
+                <button onclick="changeQty(1, -1)">-</button>
+                <span class="qty-num">1</span>
+                <button onclick="changeQty(1, 1)">+</button>
+            </div>
+        </div>
+    </div>
+    <div class="product-card" id="card-1">
+        <img src="https://placeholder.com" alt="Product">
+        <div class="product-info">
+            <h3 class="product-title">4 Friends Лестер чиз</h3>
+            <p class="product-price">141 000 сум</p>
+        </div>
+        
+        <!-- Кнопка управления -->
+        <div class="card-action" id="action-1">
+            <button class="add-initial" onclick="toggleQty(1)">+</button>
+            <div class="qty-selector" style="display: none;">
+                <button onclick="changeQty(1, -1)">-</button>
+                <span class="qty-num">1</span>
+                <button onclick="changeQty(1, 1)">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+    
+</section>
+
+<section class="products">
+    <div class="product-card">
+       <button onclick="addToCart('Fresh Apple', 2.99)">Add to Cart</button>
+<button onclick="addToCart('Banana', 1.99)">Add to Cart</button>
+<button onclick="addToCart('Fresh Milk', 1.50)">Add to Cart</button>
+<button onclick="addToCart('Bread', 0.99)">Add to Cart</button>
+    </div>
+</section>
+<script src="script.js"></script>
+<!-- Нижняя панель -->
+<div class="mobile-nav">
+    <div class="nav-item" onclick="location.href='index.html'">
+        <span class="icon">🏠</span>
+        <span class="label">Главная</span>
+    </div>
+    <div class="nav-item">
+        <span class="icon">🔍</span>
+        <span class="label">Поиск</span>
+        
+    </div>
+    <!-- ДОБАВЛЯЕМ ONCLICK СЮДА -->
+    <div class="nav-item" onclick="toggleCart()">
+        <span class="icon">🛒</span>
+        <span class="label">Корзина</span>
+        <div class="cart-badge" id="nav-badge">0</div>
+    </div>
+    <div class="nav-item">
+        <span class="icon">👤</span>
+        <span class="label">Профиль</span>
+    </div>
+</div>
+
+<!-- Боковая корзина (Sidebar) -->
+<div id="cartSidebar" class="cart-sidebar">
+    <div class="cart-header">
+        <h3>Ваш заказ</h3>
+        <button onclick="toggleCart()" class="close-btn">✕</button>
+    </div>
+    <div id="cart-items">
+        <!-- Сюда JS добавит товары -->
+    </div>
+    <div class="cart-footer">
+        <div class="total-row">
+            <span>Итого:</span>
+            <span id="cart-total">0</span> сум
+        </div>
+        <button class="order-btn">Оформить заказ</button>
+    </div>
+</div>
+
+
+<footer class="premium-footer">
+    <div class="footer-container">
+        <!-- Блок 1: О бренде -->
+        <div class="footer-info">
+            <div class="footer-logo">REGISTON <span>MARKET</span></div>
+            <p>Ваш надежный гид в мире свежих продуктов в Чирчике. Качество, проверенное временем.</p>
+            <div class="social-links">
+                <a href="#">📱 Instagram</a>
+                <a href="#">✈️ Telegram</a>
+                <a href="#">📘 Facebook</a>
+            </div>
+        </div>
+
+        <!-- Блок 2: Навигация -->
+        <div class="footer-links">
+            <h4>Меню</h4>
+            <ul>
+                <li><a href="#">Каталог</a></li>
+                <li><a href="#">Акции</a></li>
+                <li><a href="#">Доставка</a></li>
+                <li><a href="#">О нас</a></li>
+            </ul>
+        </div>
+
+        <!-- Блок 3: Контакты -->
+        <div class="footer-contacts">
+            <h4>Контакты</h4>
+            <p>📍 г. Чирчик, ул. Ш. Рашидова, 12</p>
+            <p>📞 +998 70 123 45 67</p>
+            <p>⏰ 08:00 - 23:00 (Без выходных)</p>
+        </div>
+    </div>
+    
+    <div class="footer-bottom">
+        <p>© 2026 Registon Market. Все права защищены. Сделано с ❤️ в Чирчике.</p>
+    </div>
+</footer>
+
+</body>
+</html>

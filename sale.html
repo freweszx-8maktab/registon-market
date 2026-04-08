@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <title>Document</title>
+</head>
+<body>
+    <header class="main-header">
+    <div class="header-container">
+        <!-- Логотип -->
+        <div class="logo" onclick="location.href='index.html'">
+            REGISTON <span>MARKET</span>
+        </div>
+
+        <!-- Переключатель (Фишка Les Ailes) -->
+        <div class="delivery-type">
+            <button class="type-btn active" onclick="selectType(this)">Доставка</button>
+            <button class="type-btn" onclick="selectType(this)">Самовывоз</button>
+        </div>
+
+        <!-- Правая часть -->
+        <div class="header-actions">
+            <nav class="nav-links">
+                <a href="./sale.html">Акции</a>
+                <a href="./info.html">О нас</a>
+                <a href="fili.html">Филиалы</a>
+            </nav>
+            <div class="header-cart" onclick="toggleCart()">
+                <span class="cart-icon"> <a href="./index.html">Registon Market</a></span>
+                <span class="cart-badge">0</span>
+            </div>
+        </div>
+    </div>
+</header>
+    <main class="sale-page">
+    <div class="container">
+        <h1 class="page-title">Акции и скидки</h1>
+        
+        <!-- Если акций НЕТ (как на твоем скрине) -->
+        <div id="no-offers" class="empty-state" style="display: none;">
+            <div class="empty-icon">🏷️</div>
+            <p>В вашем городе пока нет активных акций</p>
+            <button onclick="location.href='index.html'" class="go-back">Перейти в меню</button>
+        </div>
+
+        <!-- Если акции ЕСТЬ -->
+        <div id="offers-grid" class="offers-grid">
+            <!-- Карточка акции -->
+            <div class="sale-card">
+                <div class="sale-image green">
+                    <img src="https://flaticon.com" alt="Free Delivery">
+                </div>
+                <div class="sale-info">
+                    <h3>Бесплатная доставка</h3>
+                    <p>При заказе на сумму свыше 150 000 сум в Чирчике доставка бесплатно!</p>
+                    <span class="sale-date">До 30 апреля</span>
+                </div>
+            </div>
+
+            <div class="sale-card">
+                <div class="sale-image orange">
+                    <img src="https://flaticon.com" alt="Sale">
+                </div>
+                <div class="sale-info">
+                    <h3>Утренний хруст</h3>
+                    <p>Скидка 15% на всю выпечку Registon Market до 11:00 утра.</p>
+                    <span class="sale-date">Ежедневно</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</main>
+<footer class="premium-footer">
+    <div class="footer-container">
+        <!-- Блок 1: О бренде -->
+        <div class="footer-info">
+            <div class="footer-logo">REGISTON <span>MARKET</span></div>
+            <p>Ваш надежный гид в мире свежих продуктов в Чирчике. Качество, проверенное временем.</p>
+            <div class="social-links">
+                <a href="#">📱 Instagram</a>
+                <a href="#">✈️ Telegram</a>
+                <a href="#">📘 Facebook</a>
+            </div>
+        </div>
+
+        <!-- Блок 2: Навигация -->
+        <div class="footer-links">
+            <h4>Меню</h4>
+            <ul>
+                <li><a href="#">Каталог</a></li>
+                <li><a href="#">Акции</a></li>
+                <li><a href="#">Доставка</a></li>
+                <li><a href="#">О нас</a></li>
+            </ul>
+        </div>
+
+        <!-- Блок 3: Контакты -->
+        <div class="footer-contacts">
+            <h4>Контакты</h4>
+            <p>📍 г. Чирчик, ул. Ш. Рашидова, 12</p>
+            <p>📞 +998 70 123 45 67</p>
+            <p>⏰ 08:00 - 23:00 (Без выходных)</p>
+        </div>
+    </div>
+    
+    <div class="footer-bottom">
+        <p>© 2026 Registon Market. Все права защищены. Сделано с ❤️ в Чирчике.</p>
+    </div>
+</footer>
+</body>
+</html>

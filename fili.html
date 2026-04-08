@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <title>Document</title>
+</head>
+<body>
+    <header class="main-header">
+    <div class="header-container">
+        <!-- Логотип -->
+        <div class="logo" onclick="location.href='index.html'">
+            REGISTON <span>MARKET</span>
+        </div>
+
+        <!-- Переключатель (Фишка Les Ailes) -->
+        <div class="delivery-type">
+            <button class="type-btn active" onclick="selectType(this)">Доставка</button>
+            <button class="type-btn" onclick="selectType(this)">Самовывоз</button>
+        </div>
+
+        <!-- Правая часть -->
+        <div class="header-actions">
+            <nav class="nav-links">
+                <a href="./sale.html">Акции</a>
+                <a href="#about-us">О нас</a>
+                <a href="fili.html">О нас</a>
+            </nav>
+            <div class="header-cart" onclick="toggleCart()">
+                <span class="cart-icon"> <a href="./index.html">Registon Market</a></span>
+                <span class="cart-badge">0</span>
+            </div>
+        </div>
+    </div>
+</header>
+    <section id="branches" class="branches-section">
+    <div class="container">
+        <h2 class="section-title">Наши филиалы в Чирчике</h2>
+        
+        <div class="branches-wrapper">
+            <!-- Левая часть: Карта -->
+            <div class="map-container">
+                <iframe src="https://yandex.ru" width="100%" height="450" frameborder="0"></iframe>
+            </div>
+
+            <!-- Правая часть: Список -->
+            <div class="branches-list">
+                <div class="branch-card active">
+                    <h3>Registon Market Central</h3>
+                    <p>📍 ул. Шарафа Рашидова, 12</p>
+                    <p>🕒 08:00 - 23:00</p>
+                    <span class="status">Открыто</span>
+                </div>
+
+                <div class="branch-card">
+                    <h3>Tehno Registon</h3>
+                    <p>📍 ул. Шарафа Рашидова, 11</p>
+                    <p>🕒 09:00 - 21:00</p>
+                    <span class="status">Открыто</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<footer class="premium-footer">
+    <div class="footer-container">
+        <!-- Блок 1: О бренде -->
+        <div class="footer-info">
+            <div class="footer-logo">REGISTON <span>MARKET</span></div>
+            <p>Ваш надежный гид в мире свежих продуктов в Чирчике. Качество, проверенное временем.</p>
+            <div class="social-links">
+                <a href="#">📱 Instagram</a>
+                <a href="#">✈️ Telegram</a>
+                <a href="#">📘 Facebook</a>
+            </div>
+        </div>
+
+        <!-- Блок 2: Навигация -->
+        <div class="footer-links">
+            <h4>Меню</h4>
+            <ul>
+                <li><a href="#">Каталог</a></li>
+                <li><a href="#">Акции</a></li>
+                <li><a href="#">Доставка</a></li>
+                <li><a href="#">О нас</a></li>
+            </ul>
+        </div>
+
+        <!-- Блок 3: Контакты -->
+        <div class="footer-contacts">
+            <h4>Контакты</h4>
+            <p>📍 г. Чирчик, ул. Ш. Рашидова, 12</p>
+            <p>📞 +998 70 123 45 67</p>
+            <p>⏰ 08:00 - 23:00 (Без выходных)</p>
+        </div>
+    </div>
+    
+    <div class="footer-bottom">
+        <p>© 2026 Registon Market. Все права защищены. Сделано с ❤️ в Чирчике.</p>
+    </div>
+</footer>
+</body>
+</html>
